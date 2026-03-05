@@ -1,0 +1,27 @@
+# 学生信息管理系统
+
+## 项目结构
+- `backend/` : Spring Boot 后端
+- `frontend/`: Vue 2 前端
+- `database/`: 数据库初始化脚本
+
+## 如何运行
+
+### 1. 数据库
+- 安装 MySQL，创建数据库并执行 `database/init.sql`
+
+### 2. 后端
+- 进入 `backend` 目录
+- 修改 `src/main/resources/application.properties` 中的数据库用户名和密码
+- 执行 `mvn spring-boot:run`（需安装 Maven 和 JDK 11+）
+
+### 3. 前端
+- 进入 `frontend` 目录
+- 执行 `npm install` 安装依赖
+- 执行 `npm run serve` 启动
+- 访问 `http://localhost:8080`
+
+### 默认账号
+- 管理员：admin / 123456
+- 教师：teacher1 / 123456
+- 学生：student1 / 123456

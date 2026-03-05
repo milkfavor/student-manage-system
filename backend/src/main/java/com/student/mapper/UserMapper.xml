@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.student.mapper.UserMapper">
+
+    <select id="selectByUsernameAndPassword" resultType="com.student.entity.User">
+        select id, username, password, role, create_time as createTime
+        from sys_user
+        where username = #{username} and password = #{password}
+    </select>
+
+    <insert id="insert" parameterType="com.student.entity.User">
+        insert into sys_user (username, password, role, create_time)
+        values (#{username}, #{password}, #{role}, #{createTime})
+    </insert>
+
+</mapper>
